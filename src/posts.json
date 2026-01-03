@@ -1,0 +1,20 @@
+[
+    {
+        "title": "Tutorial Belajar ReactJS",
+        "tags": ["react", "frontend"],
+        "date": "2026-01-01",
+        "isNew": true
+    },
+    {
+        "title": "Meningkatkan Performa di ReactJS",
+        "tags": ["react", "frontend"],
+        "date": "2026-01-02",
+        "isNew": false
+    },
+    {
+        "title": "Cara Menggunakan Chakra-UI di ReactJS",
+        "tags": ["react", "css"],
+        "date": "2026-01-03",
+        "isNew": false
+    }
+]
